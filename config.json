@@ -1,16 +1,16 @@
 {
   "zoekopdrachten": [
     {
-      "naam": "Delfland do 4 dec",
-      "datum": "2026-12-04",
+      "naam": "Delfland za 6 dec",
+      "datum": "2026-12-06",
       "holes": 9,
       "lussen": [
         "rood",
         "geel",
         "blauw"
       ],
-      "van": "09:30",
-      "tot": "14:30",
+      "van": "10:30",
+      "tot": "15:00",
       "spelers": 1
     }
   ]
